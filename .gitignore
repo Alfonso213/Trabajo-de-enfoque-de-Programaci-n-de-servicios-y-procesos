@@ -1,0 +1,12 @@
+# Java compilado
+*.class
+bin/
+out/
+target/
+
+# VS Code
+.vscode/
+
+# Sistema
+.DS_Store
+Thumbs.db
